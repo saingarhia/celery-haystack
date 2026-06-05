@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "celery_haystack"
+version = "2.0.2"
+description = "Custom fork of celery-haystack recovered from legacy venv, updated for Celery 5+"
+readme = "README.md"
+authors = [
+  { name = "Dipayan Ray", email = "dipayan.ray@euphoricthought.com" }
+]
+requires-python = ">=3.8"
+dependencies = [
+  "celery>=5.5.0",
+  "django-haystack>=3.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/Sendhub/celery-haystack.git"
+Repository = "https://github.com/Sendhub/celery-haystack.git"
+Issues = "https://github.com/Sendhub/celery-haystack.git"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["celery_haystack*"]
